@@ -1,0 +1,580 @@
+body {
+  background: #03040c;
+}
+.mast,
+.studio {
+  font:
+    bold 1.04vw/1.25 Arial,
+    sans-serif;
+  color: white;
+}
+.mast,
+.tools,
+.mast nav,
+.signin,
+.strip,
+.pitch div,
+.pitch a,
+.pitch button,
+.benefits a,
+.story,
+#subscribe div {
+  display: flex;
+  align-items: center;
+}
+.mast,
+.studio h2,
+.pitch,
+.strip,
+.benefits,
+.tools,
+#subscribe b,
+.story small {
+  text-transform: uppercase;
+}
+.mast {
+  height: 4.7vw;
+  background: linear-gradient(110deg, #070313, #010209 55%, #080917);
+  border-bottom: 2px solid #292246;
+  position: relative;
+  z-index: 5;
+}
+.mark {
+  width: 29.8%;
+  aspect-ratio: 458/96;
+  background: url(/reach.webp) 0 0/335.37% 900%;
+  align-self: flex-start;
+  clip-path: polygon(0 0, 100% 0, 82% 100%, 0 100%);
+}
+.mast nav {
+  justify-content: space-between;
+  width: 41.7%;
+  margin-left: 1%;
+}
+.mast nav a {
+  padding: 0.4vw 0;
+  position: relative;
+}
+.mast nav a.active,
+.mast a:hover,
+.tools button:hover,
+.strip a:hover {
+  color: white;
+  text-shadow:
+    0 0 6px #b120ff,
+    0 0 17px #a020ff;
+}
+.mast nav a.active:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: #ca30ff;
+  box-shadow: 0 0 12px 2px #9813fc;
+}
+.tools {
+  margin-left: auto;
+  margin-right: 4.2%;
+  gap: 2.4vw;
+}
+.tools button,
+.pitch button,
+#subscribe button {
+  background: none;
+  border: 0;
+  color: white;
+  padding: 0;
+}
+.tools a {
+  position: relative;
+}
+.tools svg {
+  display: block;
+  width: 1.7vw;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+}
+.signin {
+  gap: 0.6vw;
+  font-size: 0.87vw;
+}
+.signin svg {
+  border: 1px solid #c5bdff;
+  border-radius: 50%;
+  width: 2.1vw;
+  padding: 0.26vw;
+}
+#cartcount {
+  position: absolute;
+  top: -0.5vw;
+  right: -0.9vw;
+  border-radius: 50%;
+  background: #aa00ff;
+  font-size: 0.8vw;
+  padding: 0.13vw 0.38vw;
+}
+#menu {
+  display: none;
+}
+.panorama {
+  height: 22.1vw;
+  background: url(/reach.webp) center -4.7vw/100vw auto no-repeat;
+  position: relative;
+}
+.panorama h1 {
+  margin: 0;
+}
+.pitch {
+  position: absolute;
+  top: 13vw;
+  left: 5vw;
+  width: 32vw;
+  padding: 0.64vw 0 1.6vw 2.2vw;
+  background: radial-gradient(
+    ellipse at left,
+    #06091a,
+    #030614 85%,
+    transparent
+  );
+  backdrop-filter: blur(12px);
+  border-radius: 1vw;
+}
+.pitch p {
+  font: 500 1.12vw/1.35 Arial;
+  letter-spacing: 0.046vw;
+  margin: 0 0 1.14vw;
+}
+.pitch div {
+  gap: 2.1vw;
+}
+.pitch a,
+.pitch button {
+  height: 2.75vw;
+  border-radius: 0.35vw;
+  transform: skew(-9deg);
+  justify-content: center;
+  font: bold 0.94vw Arial;
+  text-transform: uppercase;
+}
+.pitch a {
+  width: 14.15vw;
+  gap: 0.55vw;
+  background: linear-gradient(#6d0eb1, #b800ff);
+  box-shadow: 0 0 1.2vw #9200e44a;
+}
+.pitch i {
+  width: 1.9vw;
+}
+.pitch span {
+  font-size: 1.45vw;
+}
+.pitch button {
+  width: 12.4vw;
+  border: 1.5px solid #e0ddf8;
+}
+.pitch a:hover,
+.pitch button:hover,
+.join:hover,
+.benefits a:hover {
+  filter: brightness(1.25);
+  box-shadow: 0 0 20px #8322ee88;
+}
+.studio {
+  background:
+    radial-gradient(ellipse at left, #190932, transparent 12%),
+    linear-gradient(#02030c, #070717 66%, #010109);
+}
+.featured {
+  padding: 0 4.1vw 1vw 5.25vw;
+  position: relative;
+  border-bottom: 1px solid #30264a;
+}
+.featured:before {
+  content: "";
+  position: absolute;
+  left: 3%;
+  height: 4.8vw;
+  transform: skew(-24deg);
+  width: 2px;
+  background: #bd16ff;
+  box-shadow: 0 0 9px #ae14fa;
+}
+.strip {
+  height: 3.42vw;
+  justify-content: space-between;
+}
+.studio h2 {
+  font: italic 900 1.35vw Arial;
+  letter-spacing: 0.025vw;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.9vw;
+}
+.studio h2:before {
+  content: "";
+  width: 0.59vw;
+  height: 1.35vw;
+  background: linear-gradient(#7100df, #ce00fc);
+  transform: skew(-26deg);
+  margin-left: 0.45vw;
+}
+.strip a {
+  color: #c09aff;
+  font-size: 0.91vw;
+}
+.tiles {
+  display: grid;
+  grid-template-columns: var(--columns);
+  gap: 1vw;
+}
+.tiles a {
+  display: flex;
+  align-items: end;
+  border-radius: 0.6vw;
+  background: center/cover;
+  aspect-ratio: 2.26;
+  transition: 0.2s;
+  box-shadow: 0 0 0 1px #ffffff12;
+}
+.tiles strong {
+  padding: 1vw;
+  font-size: 1.4vw;
+  background: #040414ba;
+  width: 100%;
+}
+.tiles a:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 0 18px #8434ed99;
+}
+.benefits {
+  display: grid;
+  grid-template-columns: 1fr 1.09fr 1.07fr 0.93fr 1.1fr;
+  padding: 0 4.2vw 0 5.8vw;
+  height: 5.5vw;
+  align-items: center;
+  border-bottom: 1px solid #383056;
+  box-shadow: inset 0 -0.35vw 0.8vw #27204766;
+}
+.benefits a {
+  gap: 1vw;
+  font-size: 0.84vw;
+  height: 2.1vw;
+  padding-left: 0.9vw;
+}
+.benefits a + a {
+  border-left: 1px solid #30264a;
+  padding-left: 2.4vw;
+}
+.benefits i {
+  width: 3.55vw;
+}
+.studio small {
+  display: block;
+  font: normal 0.69vw Arial;
+  color: #d9d6e7;
+  margin-top: 0.51vw;
+}
+.highlights {
+  display: grid;
+  grid-template-columns: 33% 36.7% 23%;
+  justify-content: space-between;
+  padding: 1.4vw 4.15vw 2vw;
+}
+.story {
+  gap: 1.13vw;
+  font-size: 0.97vw;
+  margin-top: 1vw;
+}
+.story i {
+  flex: none;
+  width: 11.85vw;
+  border-radius: 0.42vw;
+}
+.story small {
+  margin-top: 0.94vw;
+}
+.join {
+  align-self: start;
+}
+#subscribe {
+  position: relative;
+  padding-top: 0.1vw;
+  font-size: 0.96vw;
+}
+#subscribe i {
+  position: absolute;
+  width: 2.4vw;
+}
+#subscribe p,
+#subscribe b {
+  margin-left: 3.1vw;
+}
+#subscribe p {
+  font: normal 0.86vw/1.28 Arial;
+  margin-block: 0.5vw 0.8vw;
+}
+#subscribe input,
+#subscribe button {
+  height: 2.36vw;
+  font-size: 0.88vw;
+  border-radius: 0.4vw;
+}
+#subscribe input {
+  border: 1px solid #79749b;
+  padding: 0 4vw 0 1vw;
+  width: 100%;
+  background: #101020;
+}
+#subscribe button {
+  width: 3.8vw;
+  margin-left: -3.8vw;
+  background: linear-gradient(130deg, #7800c6, #b900ff);
+  font-size: 1.55vw;
+}
+@media (max-width: 850px) {
+  .mast {
+    height: 64px;
+    padding: 0 4%;
+    font-size: 16px;
+  }
+  .mark {
+    width: 136px;
+    aspect-ratio: 214/64;
+    background-position: 9.37% 1.8%;
+    background-size: 717.76% 1350%;
+    clip-path: none;
+    align-self: center;
+  }
+  .tools {
+    gap: 5vw;
+    margin: 0;
+  }
+  .tools svg,
+  .signin svg {
+    width: 23px;
+  }
+  .signin span {
+    display: none;
+  }
+  #cartcount {
+    font-size: 11px;
+    padding: 1px 5px;
+    top: -9px;
+    right: -8px;
+  }
+  #menu {
+    display: block;
+    font-size: 23px;
+  }
+  .mast nav {
+    display: none;
+    position: absolute;
+    top: 64px;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    padding: 24px;
+    background: #070616;
+    gap: 16px;
+    flex-direction: column;
+  }
+  .mast nav.open {
+    display: flex;
+  }
+  .panorama {
+    height: calc(44vw + 132px);
+    background-position: right -9.4vw;
+    background-size: 200vw;
+  }
+  .panorama h1 {
+    position: absolute;
+    left: 5%;
+    top: 7vw;
+    width: 34vw;
+    aspect-ratio: 450/152;
+    background: url(/reach.webp) 9.45% 16.45%/341.33% 568.42%;
+    mask-image: linear-gradient(90deg, transparent, black 3% 97%, transparent);
+  }
+  .pitch {
+    inset: 42vw 0 auto;
+    width: 100%;
+    padding: 20px 5%;
+    background: linear-gradient(transparent, #060616 15%);
+    border-radius: 0;
+  }
+  .pitch p {
+    font-size: 14px;
+    margin-bottom: 16px;
+  }
+  .pitch a,
+  .pitch button {
+    height: 42px;
+    width: 48%;
+    font-size: 12px;
+  }
+  .pitch div {
+    justify-content: space-between;
+  }
+  .pitch i {
+    display: none;
+  }
+  .pitch span {
+    font-size: 17px;
+  }
+  .strip {
+    height: 52px;
+  }
+  .studio h2 {
+    font-size: 16px;
+    gap: 10px;
+  }
+  .studio h2:before {
+    width: 7px;
+    height: 16px;
+  }
+  .strip a {
+    font-size: 11px;
+  }
+  .tiles {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .tiles a {
+    width: 100%;
+    border-radius: 6px;
+  }
+  .tiles strong {
+    font-size: 15px;
+  }
+  .benefits {
+    height: auto;
+    padding: 20px 5%;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  .benefits a,
+  .benefits a + a {
+    height: auto;
+    font-size: 11px;
+    padding: 0;
+    border: 0;
+    gap: 7px;
+  }
+  .benefits i {
+    width: 34px;
+    flex: none;
+  }
+  .studio small {
+    font-size: 9px;
+    margin-top: 5px;
+  }
+  .highlights {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding: 24px 5%;
+    max-width: 600px;
+    margin: auto;
+  }
+  .story {
+    font-size: 14px;
+    gap: 12px;
+    margin-top: 15px;
+  }
+  .story i {
+    width: 32%;
+  }
+  #subscribe {
+    font-size: 15px;
+  }
+  #subscribe i {
+    width: 32px;
+  }
+  #subscribe b,
+  #subscribe p {
+    margin-left: 42px;
+  }
+  #subscribe p {
+    font-size: 14px;
+    margin-block: 8px 14px;
+  }
+  #subscribe input,
+  #subscribe button {
+    height: 42px;
+    font-size: 15px;
+    border-radius: 6px;
+  }
+  #subscribe input {
+    padding: 0 60px 0 12px;
+  }
+  #subscribe button {
+    width: 54px;
+    margin-left: -54px;
+    font-size: 23px;
+  }
+}
+@media (max-width: 520px) {
+  .tiles {
+    grid-template-columns: 1fr;
+  }
+  .strip a {
+    font-size: 10px;
+  }
+  .studio h2 {
+    font-size: 15px;
+  }
+}
+@media (min-width: 851px) {
+  .mast nav {
+    font-size: 1.09vw;
+  }
+  .story {
+    letter-spacing: -0.024vw;
+  }
+  .pitch {
+    padding-bottom: 1.3vw;
+    mask-image: linear-gradient(90deg, transparent, black 6% 97%, transparent);
+  }
+}
+@media (max-width: 850px) {
+  .tools {
+    margin-left: auto;
+  }
+  .mark {
+    width: min(34vw, 136px);
+  }
+  .panorama {
+    background: none;
+    height: calc(44vw + 186px);
+  }
+  .panorama:before {
+    content: "";
+    display: block;
+    height: 43.6vw;
+    background: url(/reach.webp) -77vw -9.5vw/200vw auto no-repeat;
+  }
+  .panorama h1 {
+    top: calc(43vw + 9px);
+    left: 5%;
+    width: 166px;
+    mask-image: linear-gradient(90deg, transparent, black 4% 94%, transparent);
+  }
+  .pitch {
+    top: calc(43vw + 65px);
+    background: none;
+    backdrop-filter: none;
+    padding-top: 12px;
+  }
+}
+@media (max-width: 365px) {
+  .pitch p {
+    font-size: 12px;
+  }
+  .pitch a,
+  .pitch button {
+    font-size: 10px;
+  }
+}
